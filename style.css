@@ -298,19 +298,47 @@ main {
 }
 
 @media (max-width: 768px) {
+
+    /* Header Mobile Adjustments */
+    nav {
+        width: 100%;
+        padding: 0 1.5rem;
+        /* Less side padding on mobile */
+        height: 60px;
+        /* Slightly shorter on mobile */
+        display: flex;
+        /* Enforce flexbox */
+        justify-content: space-between;
+        /* Space out logo and hamburger */
+        align-items: center;
+        /* Vertically align them */
+    }
+
+    .logo {
+        font-size: 1.5rem;
+        text-decoration: none;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        /* Smaller logo on mobile */
+    }
+
     #hero-section {
         display: none !important;
     }
 
     /* Adjust padding for the first visible section since hero is gone */
     #contents {
-        padding-top: 120px;
+        padding-top: 100px;
+        /* Adjusted for shorter header */
     }
 
     /* Hamburger Menu Styles */
     #menu-icon {
         display: block;
-        font-size: 1.8rem;
+        font-size: 1.5rem;
+        /* Match logo scale */
         cursor: pointer;
         color: #fff;
     }
@@ -320,8 +348,8 @@ main {
         display: flex;
         flex-direction: column;
         position: absolute;
-        top: 85px;
-        /* Adjusted for new header height */
+        top: 76px;
+        /* Adjusted: Header height (60) + Header padding (0.5rem*2 ≈ 16) = 76px */
         left: 0;
         width: 100%;
         background-color: rgba(24, 26, 30, 0.98);
