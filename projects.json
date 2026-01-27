@@ -1,0 +1,80 @@
+[
+    {
+        "title": "Epic Games",
+        "description": "A clone of the Epic Games digital game store.",
+        "image": "./img/epicgames.png",
+        "link": "https://epic-games-clone-esedzade.netlify.app/"
+    },
+    {
+        "title": "ATB",
+        "description": "An application for managing and organizing tasks.",
+        "image": "./img/atb.png",
+        "link": "https://atbfariz.vercel.app/"
+    },
+    {
+        "title": "Country App",
+        "description": "An application that allows users to explore countries and their basic information.",
+        "image": "./img/countryapp.png",
+        "link": "https://dunyaduzdur.vercel.app/"
+    },
+    {
+        "title": "Positivus",
+        "description": "A sample project created as a test task.",
+        "image": "./img/positivus.png",
+        "link": "https://pozitivustask.vercel.app/"
+    },
+    {
+        "title": "Exam Preparation App",
+        "description": "A platform designed to help users prepare for exams.",
+        "image": "./img/imtahanproqram.png",
+        "link": "https://imtahan-program.vercel.app/"
+    },
+    {
+        "title": "Podyum Gözəllik",
+        "description": "A beauty and cosmetics website currently under development.",
+        "image": "./img/podyumgozellik.png",
+        "link": "https://podyumgozellik-testing.netlify.app/"
+    },
+    {
+        "title": "Turbo.az",
+        "description": "A car marketplace website for listing and browsing vehicles.",
+        "image": "./img/turboaz.png",
+        "link": "https://turbofariz.vercel.app/"
+    },
+    {
+        "title": "Pars Roleplay",
+        "description": "A community website created for a roleplay project.",
+        "image": "./img/project4.png",
+        "link": "#"
+    },
+    {
+        "title": "Libraff",
+        "description": "A digital library website for browsing and discovering books.",
+        "image": "./img/libraff.png",
+        "link": "https://allahinbelasiraff.netlify.app/"
+    },
+    {
+        "title": "Foody",
+        "description": "A food and restaurant website for exploring meals and menus.",
+        "image": "./img/foody.png",
+        "link": "https://foodytaskrestaurant.vercel.app/"
+    },
+    {
+        "title": "MegaMart",
+        "description": "An online supermarket platform for shopping everyday products.",
+        "image": "./img/megamart.png",
+        "link": "https://megamarttask.vercel.app/"
+    },
+    {
+        "title": "Chess Knight",
+        "description": "A website created for a chess-related concept or project.",
+        "image": "./img/chess.png",
+        "link": "https://chesshorsetask.vercel.app/"
+    },
+    {
+        "title": "Array Methods",
+        "description": "An educational project that helps users understand JavaScript array methods.",
+        "image": "./img/arraymethods.png",
+        "link": "https://arraymethods-theta.vercel.app/"
+    }
+]
